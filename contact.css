@@ -1,0 +1,91 @@
+.contact-section { padding: 80px 0; background: #f8fafc; }
+
+.contact-grid { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 80px; 
+    align-items: center; 
+}
+
+.contact-info h1 { font-size: 3rem; margin: 20px 0; line-height: 1.1; }
+.contact-info p { color: #64748b; font-size: 1.1rem; margin-bottom: 40px; }
+
+.info-cards { display: grid; gap: 20px; }
+.i-card { 
+    background: white; 
+    padding: 20px; 
+    border-radius: 16px; 
+    display: flex; 
+    gap: 20px; 
+    align-items: center; 
+    border: 1px solid #e2e8f0;
+}
+.i-card .icon { font-size: 1.5rem; background: #eff6ff; padding: 10px; border-radius: 12px; }
+.i-card h4 { margin: 0; color: #0f172a; }
+.i-card p { margin: 0; font-size: 0.9rem; }
+
+/* Formulaire */
+.contact-form-container { 
+    background: white; 
+    padding: 40px; 
+    border-radius: 24px; 
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05); 
+}
+
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; font-weight: 700; margin-bottom: 8px; font-size: 0.9rem; }
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 1rem;
+    background: #f8fafc;
+}
+
+.btn-send {
+    width: 100%;
+    background: #2563eb;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-send:hover { background: #1d4ed8; transform: translateY(-2px); }
+
+@media (max-width: 900px) {
+    .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+}
+/* On s'assure que le conteneur ne force pas de styles bizarres */
+/* --- FOOTER --- */
+.main-footer { background: #fff; padding: 80px 0 40px; border-top: 1px solid #e2e8f0; margin-top: 60px; }
+.footer-top { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 40px; padding-bottom: 60px; border-bottom: 1px solid #f1f5f9; }
+/* Style spécifique pour le logo dans le footer */
+.footer-logo-img {
+    height: 140px; /* Ajuste cette valeur selon tes préférences */
+    width: auto;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* On s'assure que le conteneur ne force pas de styles bizarres */
+.footer-brand .logo {
+    margin-bottom: 15px;
+}
+.footer-brand p { color: var(--text-light); margin-top: 15px; font-size: 0.95rem; }
+.footer-links { display: flex; gap: 80px; }
+.link-group h4 { font-size: 1rem; margin-bottom: 20px; font-weight: 800; }
+.link-group a { display: block; text-decoration: none; color: var(--text-light); margin-bottom: 10px; font-size: 0.9rem; transition: 0.3s; }
+.link-group a:hover { color: var(--secondary); }
+.footer-bottom { padding-top: 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+.footer-bottom p { font-size: 0.85rem; color: var(--text-light); }
+.partners { display: flex; align-items: center; gap: 15px; font-size: 0.85rem; color: var(--text-light); }
+.partner-name { font-weight: 700; color: var(--primary); opacity: 0.6; }

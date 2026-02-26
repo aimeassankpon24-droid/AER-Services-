@@ -1,0 +1,357 @@
+/* ═══════════════════════════════════════════════════════
+   simulateur.css — AER Services
+   Entièrement responsive : Mobile / Tablette / Desktop
+   ═══════════════════════════════════════════════════════ */
+
+/* ════════════════════════════════
+   LAYOUT SIMULATEUR
+════════════════════════════════ */
+.sim-wrapper {
+    padding: 50px 0 70px;
+    background: #f8fafc;
+    min-height: calc(100vh - 80px);
+}
+
+.sim-grid {
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    gap: 36px;
+    align-items: start;
+}
+
+
+/* ════════════════════════════════
+   PANNEAU GAUCHE — CONTRÔLES
+════════════════════════════════ */
+.sim-controls .badge {
+    background: #dbeafe;
+    color: #2563eb;
+    padding: 5px 14px;
+    border-radius: 50px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    display: inline-block;
+    margin-bottom: 14px;
+}
+
+.sim-controls h2 {
+    font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+    margin: 0 0 26px;
+    line-height: 1.2;
+    color: #0f172a;
+    font-weight: 800;
+}
+.sim-controls h2 span:last-child { color: #2563eb; }
+
+.input-card {
+    background: white;
+    padding: 28px;
+    border-radius: 22px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+}
+
+.control-group { margin-bottom: 26px; }
+.control-group:last-child { margin-bottom: 0; }
+
+.control-group label {
+    display: block;
+    font-weight: 700;
+    color: #64748b;
+    font-size: 0.86rem;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Sliders */
+input[type="range"] {
+    width: 100%;
+    cursor: pointer;
+    accent-color: #2563eb;
+    height: 6px;
+    border-radius: 3px;
+}
+
+.val-display {
+    margin-top: 8px;
+    font-weight: 800;
+    font-size: 1.05rem;
+    color: #0f172a;
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+}
+
+/* Boutons profil */
+.profile-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 7px;
+    background: #f1f5f9;
+    padding: 5px;
+    border-radius: 12px;
+}
+
+.tab-btn {
+    border: none;
+    padding: 10px 6px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+    background: transparent;
+    color: #64748b;
+    font-size: 0.76rem;
+    line-height: 1.4;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.tab-btn .tab-rate {
+    display: block;
+    font-size: 0.68rem;
+    color: #10b981;
+    font-weight: 800;
+    margin-top: 2px;
+}
+
+.tab-btn.active {
+    background: white;
+    color: #2563eb;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+.tab-btn.active .tab-rate { color: #10b981; }
+
+
+/* ════════════════════════════════
+   PANNEAU DROIT — RÉSULTATS
+════════════════════════════════ */
+.result-card {
+    background: #0f172a;
+    color: white;
+    border-radius: 28px;
+    padding: 44px;
+    position: sticky;
+    top: 90px;
+    box-shadow: 0 24px 60px rgba(15,23,42,0.2);
+}
+
+.result-header { margin-bottom: 28px; }
+.result-header p {
+    color: #94a3b8;
+    font-size: 0.95rem;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    font-weight: 600;
+}
+
+#totalCapital {
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    font-weight: 800;
+    margin: 0;
+    color: #f59e0b;
+    letter-spacing: -2px;
+    line-height: 1;
+}
+
+.mini-stats {
+    display: flex;
+    gap: 32px;
+    margin-bottom: 28px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #1e293b;
+    flex-wrap: wrap;
+}
+
+.m-stat span {
+    display: block;
+    color: #94a3b8;
+    font-size: 0.8rem;
+    margin-bottom: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.m-stat strong {
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+    font-weight: 800;
+}
+
+.text-success { color: #10b981; }
+
+/* Multiplicateur */
+.multiplier-box {
+    background: rgba(245,158,11,0.1);
+    border: 1px solid rgba(245,158,11,0.25);
+    border-radius: 12px;
+    padding: 12px 18px;
+    text-align: center;
+    margin-bottom: 22px;
+}
+.multiplier-box .mult-label {
+    font-size: 0.76rem;
+    color: #94a3b8;
+    display: block;
+    margin-bottom: 4px;
+}
+.multiplier-box .mult-val {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #f59e0b;
+}
+
+/* Graphique */
+.chart-box {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 24px;
+    height: 280px;
+}
+
+/* CTA */
+.btn-primary-full {
+    width: 100%;
+    padding: 18px;
+    border-radius: 14px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    font-weight: 800;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: 0.2px;
+}
+.btn-primary-full:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(37,99,235,0.3);
+}
+
+
+/* ════════════════════════════════
+   FOOTER (override simulateur)
+════════════════════════════════ */
+.main-footer {
+    background: #fff;
+    padding: 70px 0 40px;
+    border-top: 1px solid #e2e8f0;
+    margin-top: 0;
+}
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding-bottom: 50px;
+    border-bottom: 1px solid #f1f5f9;
+}
+.footer-logo-img { height: 72px; width: auto; margin-bottom: 10px; display: block; }
+.footer-brand .logo { margin-bottom: 12px; }
+.footer-brand p { color: #64748b; margin-top: 12px; font-size: 0.9rem; max-width: 280px; }
+.footer-links { display: flex; gap: 60px; flex-wrap: wrap; }
+.link-group h4 { font-size: 0.95rem; margin-bottom: 16px; font-weight: 800; color: #0f172a; }
+.link-group a { display: block; text-decoration: none; color: #64748b; margin-bottom: 8px; font-size: 0.88rem; transition: color 0.2s; }
+.link-group a:hover { color: #2563eb; }
+.footer-bottom {
+    padding-top: 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+.footer-bottom p { font-size: 0.8rem; color: #64748b; }
+.partners { display: flex; align-items: center; gap: 12px; font-size: 0.8rem; color: #64748b; flex-wrap: wrap; }
+.partner-name { font-weight: 700; color: #0f172a; opacity: 0.6; }
+
+/* Reveal */
+.reveal { opacity: 0; transform: translateY(30px); transition: 1s all ease; }
+.reveal.active { opacity: 1; transform: translateY(0); }
+
+
+/* ══════════════════════════════════════
+   RESPONSIVE — TABLETTE  (≤ 1023px)
+══════════════════════════════════════ */
+@media (max-width: 1023px) {
+
+    .sim-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .result-card {
+        position: static; /* Plus de sticky sur tablette */
+    }
+
+    .sim-wrapper { padding: 36px 0 60px; }
+}
+
+
+/* ══════════════════════════════════════
+   RESPONSIVE — MOBILE  (≤ 767px)
+══════════════════════════════════════ */
+@media (max-width: 767px) {
+
+    .sim-wrapper { padding: 28px 0 50px; }
+
+    .sim-controls h2 { font-size: 1.7rem; margin-bottom: 20px; }
+
+    .input-card { padding: 22px 18px; }
+
+    .control-group { margin-bottom: 22px; }
+
+    /* Mini stats en colonne si besoin */
+    .mini-stats { gap: 20px; }
+
+    .result-card { padding: 28px 22px; }
+
+    #totalCapital { font-size: 2.4rem; letter-spacing: -1px; }
+
+    .chart-box { height: 220px; padding: 14px; }
+
+    .btn-primary-full { padding: 16px; font-size: 0.95rem; }
+
+    /* Footer */
+    .footer-top { flex-direction: column; }
+    .footer-links { flex-direction: column; gap: 28px; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+    .partners { justify-content: center; }
+}
+
+
+/* ══════════════════════════════════════
+   RESPONSIVE — PETIT MOBILE  (≤ 480px)
+══════════════════════════════════════ */
+@media (max-width: 480px) {
+
+    .container { padding: 0 14px; }
+
+    .sim-controls h2 { font-size: 1.5rem; }
+
+    .input-card { padding: 18px 14px; }
+
+    .profile-tabs { gap: 4px; }
+    .tab-btn { padding: 8px 4px; font-size: 0.7rem; }
+    .tab-btn .tab-rate { font-size: 0.62rem; }
+
+    .result-card { padding: 22px 16px; border-radius: 20px; }
+
+    #totalCapital { font-size: 2rem; }
+
+    .mini-stats { flex-direction: column; gap: 14px; }
+    .m-stat strong { font-size: 1.2rem; }
+
+    .multiplier-box { padding: 10px 14px; }
+    .multiplier-box .mult-val { font-size: 1.3rem; }
+
+    .chart-box { height: 180px; padding: 10px; }
+
+    .footer-logo-img { height: 56px; }
+}

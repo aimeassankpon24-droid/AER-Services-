@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="fr" data-current-lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fonctionnement | RetraiteDigitale</title>
+    <link rel="stylesheet" href="offres.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="img/log.png" class="logo-img" alt="Logo AER">
+            </div>
+            <div class="nav-right-stack">
+                <div class="top-info-row">
+                    <span>📧 contact@retraitedigitale.fr</span>
+                    <span>📞 01 23 45 67 89</span>
+                    <span>🕒 Lun - Ven : 9h00 - 18h00</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="accueil.html"   data-i18n="nav_home">Accueil</a></li>
+                    <li><a href="offres.html"     data-i18n="nav_how">Fonctionnement</a></li>
+                    <li><a href="simulateur.html" data-i18n="nav_simulator" class="nav-cta">Simulateur</a></li>
+                    <li><a href="contact.html"    data-i18n="nav_contact">Contact</a></li>
+                    <li><a href="login.php"       data-i18n="nav_login" class="login-link">Connexion</a></li>
+                    <li>
+                        <div class="lang-switcher">
+                            <button class="lang-btn" data-lang="fr" onclick="setLang('fr')">🇫🇷 FR</button>
+                            <button class="lang-btn" data-lang="en" onclick="setLang('en')">🇬🇧 EN</button>
+                            <button class="lang-btn" data-lang="de" onclick="setLang('de')">🇩🇪 DE</button>
+                            <button class="lang-btn" data-lang="it" onclick="setLang('it')">🇮🇹 IT</button>
+                            <button class="lang-btn" data-lang="es" onclick="setLang('es')">🇪🇸 ES</button>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="container">
+            <span class="badge" data-i18n="badge">Innovation Financière</span>
+            <h1 data-i18n="hero_title">L'ingénierie financière au service de votre retraite</h1>
+            <p data-i18n="hero_subtitle">Découvrez comment nous combinons technologie de pointe et expertise humaine pour maximiser vos rendements en toute sécurité.</p>
+        </div>
+    </header>
+
+    <section class="method-section">
+        <div class="container">
+            <div class="main-card reveal">
+                <div class="card-content">
+                    <span class="subtitle" data-i18n="strategy_subtitle">Notre Stratégie</span>
+                    <h2 data-i18n="strategy_title">Une gestion pilotée intelligente</h2>
+                    <p data-i18n="strategy_text">Votre portefeuille s'adapte en temps réel aux marchés grâce à nos algorithmes propriétaires.</p>
+                    <div class="features-grid">
+                        <div class="feature">
+                            <div class="icon">📈</div>
+                            <h4 data-i18n="feature_diversification">Diversification</h4>
+                            <p data-i18n="feature_diversification_text">Actions, Obligations et Immobilier répartis intelligemment.</p>
+                        </div>
+                        <div class="feature">
+                            <div class="icon">🛡️</div>
+                            <h4 data-i18n="feature_security">Sécurisation</h4>
+                            <p data-i18n="feature_security_text">Protection progressive de votre capital à l'approche du départ.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-visual">
+                    <div class="pie-chart"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SECTION OFFRES — CARTES DÉTAILLÉES
+    ════════════════════════════════════════ -->
+    <section class="offers-section reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle" data-i18n="offers_subtitle">Nos Solutions</span>
+                <h2 data-i18n="offers_title">Des stratégies adaptées à votre profil</h2>
+            </div>
+
+            <div class="offers-grid">
+
+                <!-- ── CARTE 1 : JEUNES ── -->
+                <div class="offer-card">
+                    <div class="card-header">
+                        <span class="offer-icon">🌱</span>
+                        <h3 data-i18n="profile_young">Profil Jeunes</h3>
+                        <p class="target" data-i18n="profile_young_target">Moins de 35 ans · Horizon 25-40 ans</p>
+                        <div class="rate-badge">
+                            <span>Rendement estimé</span>
+                            <span class="rate-value">20 % / an</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-desc" data-i18n="profile_young_text">Horizon long = prise de risque maximale. On mise sur la croissance mondiale pour faire fructifier chaque euro versé.</p>
+                        <div class="alloc-section">
+                            <p class="alloc-title">📊 Répartition du portefeuille</p>
+                            <div class="alloc-bar-row">
+                                <div class="alloc-item">
+                                    <span>Actions</span>
+                                    <div class="bar-track"><div class="bar-fill bar-actions" style="width:90%"></div></div>
+                                    <span class="pct">90%</span>
+                                </div>
+                                <div class="alloc-item">
+                                    <span>Immobilier</span>
+                                    <div class="bar-track"><div class="bar-fill bar-immo" style="width:7%"></div></div>
+                                    <span class="pct">7%</span>
+                                </div>
+                                <div class="alloc-item">
+                                    <span>Liquidités</span>
+                                    <div class="bar-track"><div class="bar-fill bar-liquidite" style="width:3%"></div></div>
+                                    <span class="pct">3%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="stats-grid">
+                            <div class="stat-box"><span class="stat-val">100 €</span><span class="stat-lbl">Versement min./mois</span></div>
+                            <div class="stat-box"><span class="stat-val">25 ans</span><span class="stat-lbl">Horizon recommandé</span></div>
+                            <div class="stat-box"><span class="stat-val">~180 K€</span><span class="stat-lbl">Capital projeté (25 ans)</span></div>
+                            <div class="stat-box"><span class="stat-val">100 %</span><span class="stat-lbl">Capital disponible</span></div>
+                        </div>
+                        <div class="fiscal-box">
+                            <span class="fiscal-icon">🔓</span>
+                            <p class="fiscal-text" data-i18n="fiscal_young">Retrait partiel possible <strong>à partir de la moitié de votre durée d'épargne</strong> · Capital disponible progressivement · Épargne sécurisée jusqu'au terme</p>
+                        </div>
+                        <ul class="points-list">
+                            <li>ETF Monde (MSCI World) à frais ultra-réduits</li>
+                            <li>Rééquilibrage automatique trimestriel</li>
+                            <li>Sortie en capital ou en rente au choix à la retraite</li>
+                            <li>Transmission facilitée aux bénéficiaires</li>
+                        </ul>
+                    </div>
+                    <a href="simulateur.html" class="btn-offer" data-i18n="profile_young_cta">🚀 Lancer mon avenir</a>
+                </div>
+
+                <!-- ── CARTE 2 : SALARIÉS (featured) ── -->
+                <div class="offer-card featured">
+                    <div class="card-header">
+                        <span class="offer-tag" data-i18n="profile_employee_tag">⭐ Le plus choisi</span>
+                        <span class="offer-icon">💼</span>
+                        <h3 data-i18n="profile_employee">Profil Salariés</h3>
+                        <p class="target" data-i18n="profile_employee_target">35 – 55 ans · Équilibre optimal</p>
+                        <div class="rate-badge">
+                            <span>Rendement estimé</span>
+                            <span class="rate-value">25 % / an</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-desc" data-i18n="profile_employee_text">Le parfait équilibre entre performance et sécurité pour compléter votre retraite d'État et maintenir votre niveau de vie.</p>
+                        <div class="alloc-section">
+                            <p class="alloc-title">📊 Répartition du portefeuille</p>
+                            <div class="alloc-bar-row">
+                                <div class="alloc-item">
+                                    <span>Actions</span>
+                                    <div class="bar-track"><div class="bar-fill bar-actions" style="width:50%"></div></div>
+                                    <span class="pct">50%</span>
+                                </div>
+                                <div class="alloc-item">
+                                    <span>Immobilier</span>
+                                    <div class="bar-track"><div class="bar-fill bar-immo" style="width:25%"></div></div>
+                                    <span class="pct">25%</span>
+                                </div>
+                                <div class="alloc-item">
+                                    <span>Obligations</span>
+                                    <div class="bar-track"><div class="bar-fill bar-oblig" style="width:20%"></div></div>
+                                    <span class="pct">20%</span>
+                                </div>
+                                <div class="alloc-item">
+                                    <span>Liquidités</span>
+                                    <div class="bar-track"><div class="bar-fill bar-liquidite" style="width:5%"></div></div>
+                                    <span class="pct">5%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="stats-grid">
+                            <div class="stat-box"><span class="stat-val">150 €</span><span class="stat-lbl">Versement min./mois</span></div>
+                            <div class="stat-box"><span class="stat-val">15 ans</span><span class="stat-lbl">Horizon recommandé</span></div>
+                            <div class="stat-box"><span class="stat-val">~95 K€</span><span class="stat-lbl">Capital projeté (15 ans)</span></div>
+                            <div class="stat-box"><span class="stat-val">+ 500 €</span><span class="stat-lbl">Rente mensuelle est.</span></div>
+                        </div>
+                        <div class="fiscal-box">
+                            <span class="fiscal-icon">🔓</span>
+                            <p class="fiscal-text" data-i18n="fiscal_employee">Retrait partiel possible <strong>à partir de la moitié de votre durée d'épargne</strong> · Capital disponible progressivement · Rente ou capital versé à terme</p>
+                        </div>
+                        <ul class="points-list">
+                            <li>Sécurisation progressive à 5 ans de la retraite</li>
+                            <li>Option rente viagère avec réversion au conjoint</li>
+                            <li>Transfert PEE / PERCO existant possible</li>
+                            <li>Épargne protégée et non saisissable</li>
+                        </ul>
+                    </div>
+                    <a href="simulateur.html" class="btn-offer featured-btn" data-i18n="profile_employee_cta">💰 Calculer mon complément</a>
+                </div>
+
+                <!-- ── CARTE 3 : INDÉPENDANTS ── -->
+                <div class="offer-card">
+                    <div class="card-header">
+                        <span class="offer-icon">🛠️</span>
+                        <h3 data-i18n="profile_freelance">Profil Indépendants</h3>
+                        <p class="target" data-i18n="profile_freelance_target">TNS · Entrepreneurs · Libéraux</p>
+                        <div class="rate-badge">
+                            <span>Rendement estimé</span>
+                            <span class="rate-value">27 % / an</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-desc" data-i18n="profile_freelance_text">Conçu pour ceux qui n'ont pas de retraite complémentaire d'entreprise. Versements flexibles, avantages fiscaux maximaux.</p>
+                        <div class="alloc-section">
+                            <p class="alloc-title">📊 Répartition du portefeuille</p>
+                            <div class="alloc-bar-row">
+                                <div class="alloc-item">
+                                    <span>Actions</span>
+                                    <div class="bar-track"><div class="bar-fill bar-actions" style="width:65%"></div></div>
+                                    <span class="pct">65%</span>
+                                </div>
+                                <div class="alloc-item">
+                                    <span>Immobilier</span>
+                                    <div class="bar-track"><div class="bar-fill bar-immo" style="width:20%"></div></div>
+                                    <span class="pct">20%</span>
+                                </div>
+                                <div class="alloc-item">
+                                    <span>Obligations</span>
+                                    <div class="bar-track"><div class="bar-fill bar-oblig" style="width:10%"></div></div>
+                                    <span class="pct">10%</span>
+                                </div>
+                                <div class="alloc-item">
+                                    <span>Garanti</span>
+                                    <div class="bar-track"><div class="bar-fill bar-garanti" style="width:5%"></div></div>
+                                    <span class="pct">5%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="stats-grid">
+                            <div class="stat-box"><span class="stat-val">200 €</span><span class="stat-lbl">Versement min./mois</span></div>
+                            <div class="stat-box"><span class="stat-val">20 ans</span><span class="stat-lbl">Horizon recommandé</span></div>
+                            <div class="stat-box"><span class="stat-val">~76 K€</span><span class="stat-lbl">Capital projeté (20 ans)*</span></div>
+                            <div class="stat-box"><span class="stat-val">Flexible</span><span class="stat-lbl">Fréquence de versement</span></div>
+                        </div>
+                        <div class="fiscal-box">
+                            <span class="fiscal-icon">🔓</span>
+                            <p class="fiscal-text" data-i18n="fiscal_freelance">Retrait partiel possible <strong>à partir de la moitié de votre durée d'épargne</strong> · Capital disponible progressivement · Versements modulables selon vos revenus</p>
+                        </div>
+                        <ul class="points-list">
+                            <li>Versements modulables selon revenus variables</li>
+                            <li>Suspension possible sans pénalité</li>
+                            <li>Compatible cumul PER individuel + PER collectif</li>
+                            <li>Épargne protégée et non saisissable</li>
+                        </ul>
+                    </div>
+                    <a href="simulateur.html" class="btn-offer" data-i18n="profile_freelance_cta">🛡️ Protéger mon activité</a>
+                </div>
+
+            </div><!-- /offers-grid -->
+
+            <p style="text-align:center; font-size:0.75rem; color:#94a3b8; margin-top:18px;">* Projection indicative basée sur 200 €/mois · Les performances passées ne préjugent pas des performances futures.</p>
+        </div>
+    </section>
+
+    <section class="fees-highlight">
+        <div class="container">
+            <div class="glass-card reveal">
+                <h2>
+                    <span data-i18n="fees_title">Zéro frais cachés.</span>
+                    <span data-i18n="fees_title_span"> Zéro compromis.</span>
+                </h2>
+                <div class="fees-display">
+                    <div class="fee-block">
+                        <span class="amount" data-target="0">0%</span>
+                        <span class="label" data-i18n="fees_entry">Frais d'entrée</span>
+                    </div>
+                    <div class="fee-divider"></div>
+                    <div class="fee-block">
+                        <span class="amount" data-target="0.6">0.6%</span>
+                        <span class="label" data-i18n="fees_management">Gestion annuelle</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SECTION À PROPOS
+    ════════════════════════════════════════ -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-header reveal">
+                <span class="subtitle" data-i18n="about_subtitle">Qui sommes-nous</span>
+                <h2 data-i18n="about_title">AER Services — L'épargne retraite réinventée</h2>
+                <p class="about-lead" data-i18n="about_lead">
+                    Fondée par des experts en gestion de patrimoine et en ingénierie financière, AER Services est une société spécialisée dans la constitution et l'optimisation de l'épargne retraite à destination des particuliers et des travailleurs indépendants en Europe.
+                </p>
+            </div>
+            <div class="about-grid reveal">
+                <div class="about-block">
+                    <div class="about-icon">🏛️</div>
+                    <h4 data-i18n="about_mission_title">Notre mission</h4>
+                    <p data-i18n="about_mission_text">Démocratiser l'accès à une épargne retraite performante, jusqu'ici réservée aux grandes fortunes, en proposant des solutions transparentes, automatisées et sans frais cachés à tout épargnant quelle que soit sa situation.</p>
+                </div>
+                <div class="about-block">
+                    <div class="about-icon">📍</div>
+                    <h4 data-i18n="about_location_title">Notre implantation</h4>
+                    <p data-i18n="about_location_text">AER Services est enregistrée et réglementée conformément au droit européen en vigueur. Nos équipes opèrent depuis plusieurs pays membres de l'Union Européenne pour garantir une proximité optimale avec nos clients.</p>
+                </div>
+                <div class="about-block">
+                    <div class="about-icon">🤝</div>
+                    <h4 data-i18n="about_partners_title">Nos partenaires</h4>
+                    <p data-i18n="about_partners_text">Nous travaillons en partenariat avec des institutions financières de premier plan — Crédit Agricole, Generali, Suravenir — pour vous offrir des supports d'investissement solides, diversifiés et régulièrement audités.</p>
+                </div>
+                <div class="about-block">
+                    <div class="about-icon">🔐</div>
+                    <h4 data-i18n="about_security_title">Sécurité des fonds</h4>
+                    <p data-i18n="about_security_text">Vos fonds sont cantonnés et séparés des actifs propres de la société, conformément aux exigences réglementaires. Ils bénéficient d'une protection juridique renforcée et ne peuvent en aucun cas être utilisés à d'autres fins.</p>
+                </div>
+            </div>
+            <div class="key-numbers reveal">
+                <div class="kn-item">
+                    <span class="kn-val">+12 000</span>
+                    <span class="kn-lbl" data-i18n="kn_clients">Clients accompagnés</span>
+                </div>
+                <div class="kn-sep"></div>
+                <div class="kn-item">
+                    <span class="kn-val">8 ans</span>
+                    <span class="kn-lbl" data-i18n="kn_experience">d'expérience</span>
+                </div>
+                <div class="kn-sep"></div>
+                <div class="kn-item">
+                    <span class="kn-val">5 pays</span>
+                    <span class="kn-lbl" data-i18n="kn_countries">de présence en Europe</span>
+                </div>
+                <div class="kn-sep"></div>
+                <div class="kn-item">
+                    <span class="kn-val">97 %</span>
+                    <span class="kn-lbl" data-i18n="kn_satisfaction">de clients satisfaits</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SECTION CONDITIONS & AVANTAGES
+    ════════════════════════════════════════ -->
+    <section class="terms-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="subtitle" data-i18n="terms_subtitle">Transparence totale</span>
+                <h2 data-i18n="terms_title">Conditions d'adhésion &amp; Avantages clients</h2>
+            </div>
+            <div class="terms-grid reveal">
+
+                <!-- Colonne gauche : CONDITIONS -->
+                <div class="terms-col conditions-col">
+                    <div class="col-header">
+                        <span class="col-icon">📋</span>
+                        <h3 data-i18n="conditions_title">Conditions d'adhésion</h3>
+                    </div>
+                    <div class="condition-item">
+                        <div class="ci-number">01</div>
+                        <div class="ci-content">
+                            <h5 data-i18n="cond_age_title">Âge d'adhésion</h5>
+                            <p data-i18n="cond_age_text">Tout particulier âgé de 18 à 70 ans résidant dans un pays membre de l'Union Européenne peut souscrire un contrat AER. Une pièce d'identité valide et un justificatif de domicile sont requis.</p>
+                        </div>
+                    </div>
+                    <div class="condition-item">
+                        <div class="ci-number">02</div>
+                        <div class="ci-content">
+                            <h5 data-i18n="cond_kyc_title">Vérification KYC obligatoire</h5>
+                            <p data-i18n="cond_kyc_text">Conformément à la réglementation anti-blanchiment européenne (LCB-FT), chaque client doit fournir 4 documents KYC : identité, domicile, revenus et justificatif complémentaire. L'activation du compte intervient après validation complète du dossier.</p>
+                        </div>
+                    </div>
+                    <div class="condition-item">
+                        <div class="ci-number">03</div>
+                        <div class="ci-content">
+                            <h5 data-i18n="cond_lock_title">🔓 Disponibilité du capital</h5>
+                            <p data-i18n="cond_lock_text">Un retrait partiel est autorisé à partir de la moitié de la durée d'épargne choisie à la souscription. Le capital restant continue de fructifier jusqu'au terme du contrat.</p>
+                        </div>
+                    </div>
+                    <div class="condition-item">
+                        <div class="ci-number">04</div>
+                        <div class="ci-content">
+                            <h5 data-i18n="cond_min_title">Versement minimum</h5>
+                            <p data-i18n="cond_min_text">Le versement mensuel minimum varie selon votre profil : 100 €/mois pour les jeunes épargnants, 150 €/mois pour les salariés et 200 €/mois pour les indépendants. Des versements ponctuels sont également possibles.</p>
+                        </div>
+                    </div>
+                    <div class="condition-item">
+                        <div class="ci-number">05</div>
+                        <div class="ci-content">
+                            <h5 data-i18n="cond_risk_title">Risque de perte en capital</h5>
+                            <p data-i18n="cond_risk_text">Les investissements en unités de compte sont soumis aux fluctuations des marchés financiers. Les rendements affichés sont des projections indicatives basées sur les historiques de marchés et ne constituent pas une garantie de résultat.</p>
+                        </div>
+                    </div>
+                    <div class="condition-item">
+                        <div class="ci-number">06</div>
+                        <div class="ci-content">
+                            <h5 data-i18n="cond_exit_title">Modalités de sortie</h5>
+                            <p data-i18n="cond_exit_text">À l'échéance, vous choisissez entre une sortie en capital (versement unique ou fractionné) ou une rente viagère mensuelle. Ces deux options peuvent être combinées selon votre situation personnelle.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Colonne droite : AVANTAGES -->
+                <div class="terms-col advantages-col">
+                    <div class="col-header">
+                        <span class="col-icon">✅</span>
+                        <h3 data-i18n="advantages_title">Avantages clients</h3>
+                    </div>
+                    <div class="advantage-item">
+                        <div class="adv-icon">💸</div>
+                        <div class="adv-content">
+                            <h5 data-i18n="adv_fees_title">Zéro frais d'entrée</h5>
+                            <p data-i18n="adv_fees_text">Contrairement à la plupart des assureurs traditionnels, AER Services ne prélève aucun frais à la souscription. 100 % de votre premier versement est immédiatement investi.</p>
+                        </div>
+                    </div>
+                    <div class="advantage-item">
+                        <div class="adv-icon">📊</div>
+                        <div class="adv-content">
+                            <h5 data-i18n="adv_management_title">Frais de gestion réduits</h5>
+                            <p data-i18n="adv_management_text">Seulement 0,6 % de frais de gestion annuels — 3 à 5 fois moins que la moyenne du marché — pour une gestion pilotée de qualité institutionnelle accessible à tous.</p>
+                        </div>
+                    </div>
+                    <div class="advantage-item">
+                        <div class="adv-icon">🤖</div>
+                        <div class="adv-content">
+                            <h5 data-i18n="adv_auto_title">Gestion entièrement automatisée</h5>
+                            <p data-i18n="adv_auto_text">Nos algorithmes ajustent votre allocation en temps réel en fonction de vos objectifs, de votre horizon de placement et des conditions de marché. Aucune action de votre part n'est requise.</p>
+                        </div>
+                    </div>
+                    <div class="advantage-item">
+                        <div class="adv-icon">🌍</div>
+                        <div class="adv-content">
+                            <h5 data-i18n="adv_access_title">Accessible depuis toute l'Europe</h5>
+                            <p data-i18n="adv_access_text">Notre espace client 100 % en ligne est disponible en 5 langues (FR, EN, DE, IT, ES) et accessible depuis n'importe quel appareil, 24h/24 et 7j/7.</p>
+                        </div>
+                    </div>
+                    <div class="advantage-item">
+                        <div class="adv-icon">🛡️</div>
+                        <div class="adv-content">
+                            <h5 data-i18n="adv_protection_title">Capital protégé et non saisissable</h5>
+                            <p data-i18n="adv_protection_text">L'épargne constituée dans le cadre d'un plan retraite bénéficie d'une protection juridique spécifique : elle est insaisissable par les créanciers et protégée en cas de faillite professionnelle.</p>
+                        </div>
+                    </div>
+                    <div class="advantage-item">
+                        <div class="adv-icon">📞</div>
+                        <div class="adv-content">
+                            <h5 data-i18n="adv_support_title">Accompagnement personnalisé</h5>
+                            <p data-i18n="adv_support_text">Un conseiller dédié est disponible par téléphone, email ou chat du lundi au vendredi de 9h à 18h pour répondre à toutes vos questions et vous accompagner à chaque étape de votre projet retraite.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="legal-warning reveal">
+                <span class="lw-icon">⚠️</span>
+                <div>
+                    <strong data-i18n="legal_warning_title">Avertissement réglementaire</strong>
+                    <p data-i18n="legal_warning_text">AER Services ne garantit pas les performances passées comme indicateur des performances futures. Tout investissement comporte un risque de perte en capital partiel ou total. Les projections présentées sont fournies à titre indicatif uniquement et ne constituent pas un conseil en investissement au sens de la directive MIF II. Nous vous recommandons de consulter un conseiller financier agréé avant toute décision.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <img src="img/log.png" alt="RetraiteDigitale Logo" class="footer-logo-img">
+                    </div>
+                    <p data-i18n="footer_tagline">La nouvelle ère de l'épargne retraite : simple, performante et transparente.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4 data-i18n="footer_nav">Navigation</h4>
+                        <a href="accueil.html"    data-i18n="nav_home">Accueil</a>
+                        <a href="offres.html"     data-i18n="nav_how">Fonctionnement</a>
+                        <a href="simulateur.html" data-i18n="nav_simulator">Simulateur</a>
+                    </div>
+                    <div class="link-group">
+                        <h4 data-i18n="footer_legal">Légal</h4>
+                        <a href="#" data-i18n="footer_mentions">Mentions légales</a>
+                        <a href="#" data-i18n="footer_privacy">Confidentialité</a>
+                        <a href="#" data-i18n="footer_cgu">CGU</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_copy">© 2026 RetraiteDigitale. Les performances passées ne préjugent pas des performances futures.</p>
+                <div class="partners">
+                    <span data-i18n="footer_partners">Partenaires de confiance :</span>
+                    <span class="partner-name">Crédit Agricole</span>
+                    <span class="partner-name">Generali</span>
+                    <span class="partner-name">Suravenir</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="offres.js"></script>
+    <script src="i18noffre.js"></script>
+</body>
+</html>

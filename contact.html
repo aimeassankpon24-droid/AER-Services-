@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | RetraiteDigitale</title>
+    <link rel="stylesheet" href="offres.css">
+    <link rel="stylesheet" href="contact.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        .nav-links { display: flex; align-items: center; list-style: none; }
+        .nav-links li { margin-left: 20px; }
+
+        .lang-switcher { display: flex; gap: 6px; margin-left: 16px; }
+        .lang-btn {
+            background: none;
+            border: 1.5px solid rgba(0,0,0,0.15);
+            color: #334155;
+            padding: 4px 10px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            transition: all 0.2s ease;
+        }
+        .lang-btn:hover { border-color: #ff8c00; color: #ff8c00; }
+        .lang-btn.active { background: #ff8c00; border-color: #ff8c00; color: white; }
+        body { top: 0 !important; position: static !important; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="img/log.png" class="logo-img" alt="Logo AER">
+            </div>
+            <div class="nav-right-stack">
+                <div class="top-info-row">
+                    <span>📧 <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="0f6c60617b6e6c7b4f7d6a7b7d6e667b6a6b6668667b6e636a21697d">[email&#160;protected]</a></span>
+                    <span>📞 01 23 45 67 89</span>
+                    <span>🕒 Lun - Ven : 9h00 - 18h00</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="accueil.html"   data-i18n="nav_home">Accueil</a></li>
+                    <li><a href="offres.html"     data-i18n="nav_how">Fonctionnement</a></li>
+                    <li><a href="simulateur.html" data-i18n="nav_simulator" class="nav-cta">Simulateur</a></li>
+                    <li><a href="contact.html"    data-i18n="nav_contact">Contact</a></li>
+                    <li><a href="login.php"       data-i18n="nav_login" class="login-link">Connexion</a></li>
+                    <li>
+                        <div class="lang-switcher">
+                            <button class="lang-btn" data-lang="fr" onclick="setLang('fr')">🇫🇷 FR</button>
+                            <button class="lang-btn" data-lang="en" onclick="setLang('en')">🇬🇧 EN</button>
+                            <button class="lang-btn" data-lang="de" onclick="setLang('de')">🇩🇪 DE</button>
+                            <button class="lang-btn" data-lang="it" onclick="setLang('it')">🇮🇹 IT</button>
+                            <button class="lang-btn" data-lang="es" onclick="setLang('es')">🇪🇸 ES</button>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="badge" data-i18n="contact_badge">Contact</span>
+                    <h1><span data-i18n="contact_title">Parlons de votre avenir</span></h1>
+                    <p data-i18n="contact_subtitle">Nos experts sont à votre disposition pour une étude personnalisée et confidentielle de votre dossier.</p>
+
+                    <div class="info-cards">
+                        <div class="i-card">
+                            <span class="icon">📍</span>
+                            <div>
+                                <h4 data-i18n="contact_offices">Bureaux</h4>
+                                <p>8 Rue de la Paix, 75002 Paris</p>
+                            </div>
+                        </div>
+                        <div class="i-card">
+                            <span class="icon">📞</span>
+                            <div>
+                                <h4 data-i18n="contact_phone">Téléphone</h4>
+                                <p>01 42 61 10 10</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label data-i18n="label_nom">Nom</label>
+                                <input type="text" data-i18n-placeholder="placeholder_nom" placeholder="Votre nom" required>
+                            </div>
+                            <div class="form-group">
+                                <label data-i18n="label_prenom">Prénom</label>
+                                <input type="text" data-i18n-placeholder="placeholder_prenom" placeholder="Votre prénom" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="label_email">Email</label>
+                            <input type="email" data-i18n-placeholder="placeholder_email" placeholder="nom@exemple.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="label_sujet">Sujet</label>
+                            <select>
+                                <option data-i18n-option="option_info">Demande d'informations</option>
+                                <option data-i18n-option="option_support">Support technique</option>
+                                <option data-i18n-option="option_rdv">Prendre rendez-vous</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="label_message">Message</label>
+                            <textarea rows="5" data-i18n-placeholder="placeholder_message" placeholder="Comment pouvons-nous vous aider ?"></textarea>
+                        </div>
+                        <button type="submit" class="btn-send" data-i18n="btn_send">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <img src="img/log.png" alt="RetraiteDigitale Logo" class="footer-logo-img">
+                    </div>
+                    <p data-i18n="footer_tagline">La nouvelle ère de l'épargne retraite : simple, performante et transparente.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4 data-i18n="footer_nav">Navigation</h4>
+                        <a href="index.html"          data-i18n="nav_home">Accueil</a>
+                        <a href="fonctionnement.html" data-i18n="nav_how">Fonctionnement</a>
+                        <a href="simulateur.html"     data-i18n="nav_simulator">Simulateur</a>
+                    </div>
+                    <div class="link-group">
+                        <h4 data-i18n="footer_legal">Légal</h4>
+                        <a href="#" data-i18n="footer_mentions">Mentions légales</a>
+                        <a href="#" data-i18n="footer_privacy">Confidentialité</a>
+                        <a href="#" data-i18n="footer_cgu">CGU</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_copy">©2023 AER-SERVICES  Les performances passées ne préjugent pas des performances futures.</p>
+                <div class="partners">
+                    <span data-i18n="footer_partners">Partenaires de confiance :</span>
+                    <span class="partner-name">Crédit Agricole</span>
+                    <span class="partner-name">Generali</span>
+                    <span class="partner-name">Suravenir</span>
+                </div>
+                <script src="contact.js"></script>
+                <script src="i18n-persist.js"></script>
+<script src="i18ncontact.js"></script>
+</body>
+</html>
+
+   

@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetraiteDigitale | Votre avenir en toute sécurité</title>
+    <link rel="stylesheet" href="accueil.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .lang-switcher { display: flex; gap: 6px; }
+        .lang-btn {
+            background: none;
+            border: 1.5px solid rgba(0,0,0,0.15);
+            color: #334155;
+            padding: 4px 8px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 11px;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+        .lang-btn:hover { border-color: #ff8c00; color: #ff8c00; }
+        .lang-btn.active { background: #ff8c00; border-color: #ff8c00; color: white; }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="container nav-container">
+        <div class="logo">
+            <img src="img/log.png" class="logo-img" alt="Logo AER">
+        </div>
+        <div class="nav-right-stack">
+            <div class="top-info-row">
+                <span>📧 contact@retraitedigitale.fr</span>
+                <span>📞 01 23 45 67 89</span>
+                <span>🕒 <span data-i18n="nav_hours">Lun - Ven : 9h00 - 18h00</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
+                <li><a href="offres.html" data-i18n="nav_how">Fonctionnement</a></li>
+                <li><a href="simulateur.html" class="nav-cta" data-i18n="nav_sim">Simulateur</a></li>
+                <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                <li><a href="login.php" class="login-link" data-i18n="nav_login">Connexion</a></li>
+                <li>
+                    <div class="lang-switcher">
+                        <button class="lang-btn" data-lang="fr" onclick="setLang('fr')">🇫🇷 FR</button>
+                        <button class="lang-btn" data-lang="en" onclick="setLang('en')">🇬🇧 EN</button>
+                        <button class="lang-btn" data-lang="de" onclick="setLang('de')">🇩🇪 DE</button>
+                        <button class="lang-btn" data-lang="it" onclick="setLang('it')">🇮🇹 IT</button>
+                        <button class="lang-btn" data-lang="es" onclick="setLang('es')">🇪🇸 ES</button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="hero-section">
+    <div class="container">
+        <div class="hero-layout">
+            <div class="hero-content reveal">
+                <div class="badge">AER-SERVICES</div>
+                <h1 data-i18n="hero_title">Investissez aujourd'hui pour vivre sereinement demain</h1>
+                <p class="hero-subtitle" data-i18n="hero_subtitle">AER-Services vous accompagne avec une solution sécurisée, transparente et entièrement en ligne pour préparer votre avenir en toute confiance.</p>
+                <div class="hero-btns">
+                    <a href="simulateur.html" class="btn-main btn-primary" data-i18n="hero_cta1">Lancer ma simulation</a>
+                    <a href="offres.html" class="btn-main btn-ghost" data-i18n="hero_cta2">Découvrir nos solutions</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <span class="card-icon">📈</span>
+                    <p data-i18n="hero_card">Performance annuelle ciblée</p>
+                    <div class="fake-chart"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="how-it-works reveal">
+    <div class="container">
+        <span class="subtitle" data-i18n="steps_sub">Simplicité digitale</span>
+        <h2 data-i18n="steps_title">Votre retraite en 3 étapes clés</h2>
+        <div class="steps-flex">
+            <div class="step-item">
+                <div class="step-icon-wrapper">
+                    <span class="step-number-circle">01</span>
+                    <div class="icon-bg">📊</div>
+                </div>
+                <h3 data-i18n="step1_title">Simulation gratuite</h3>
+                <p data-i18n="step1_text">Évaluez votre future pension et votre avantage fiscal en moins de 2 minutes via notre outil intelligent.</p>
+            </div>
+            <div class="step-item">
+                <div class="step-icon-wrapper">
+                    <span class="step-number-circle">02</span>
+                    <div class="icon-bg">👨‍💼</div>
+                </div>
+                <h3 data-i18n="step2_title">Conseil sur-mesure</h3>
+                <p data-i18n="step2_text">Nos experts analysent votre profil pour vous proposer la meilleure stratégie d'investissement selon vos objectifs.</p>
+            </div>
+            <div class="step-item">
+                <div class="step-icon-wrapper">
+                    <span class="step-number-circle">03</span>
+                    <div class="icon-bg">✍️</div>
+                </div>
+                <h3 data-i18n="step3_title">Signature en ligne</h3>
+                <p data-i18n="step3_text">Souscrivez instantanément avec la signature électronique. Votre épargne est activée sans aucun courrier.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+ <!-- ═══════════════════════════════════════
+         SECTION OFFRES — CARTES DÉTAILLÉES
+    ════════════════════════════════════════ -->
+    <section class="offers-section reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle" data-i18n="offers_subtitle">Nos Solutions</span>
+                <h2 data-i18n="offers_title">Des stratégies adaptées à votre profil</h2>
+            </div>
+
+            <div class="offers-grid">
+
+                <!-- ── CARTE 1 : JEUNES ── -->
+                <div class="offer-card">
+                    <div class="card-header">
+                        <span class="offer-icon">🌱</span>
+                        <h3 data-i18n="profile_young">Profil Jeunes</h3>
+                        <p class="target" data-i18n="profile_young_target">Moins de 35 ans · Horizon 25-40 ans</p>
+                        <div class="rate-badge">
+                            <span>Rendement estimé</span>
+                            <span class="rate-value">20 % / an</span>
+                        </div>
+                    </div>
+
+                    <div class="card-body">
+                        <p class="card-desc" data-i18n="profile_young_text">Horizon long = prise de risque maximale. On mise sur la croissance mondiale pour faire fructifier chaque euro versé.</p>
+
+                        <!-- Répartition -->
+                        <div class="alloc-section">
+                            <p class="alloc-title">📊 Répartition du portefeuille</p>
+                            <div class="alloc-bar-row">
+                                <div class="alloc-item">
+                                    <span>Actions</span>
+                                    <div class="bar-track"><div class="bar-fill bar-actions" style="width:90%"></div></div>
+                                    <span class="pct">90%</span>
+                                </div>
+                                <div class="alloc-item">
+                                    <span>Immobilier</span>
+                                    <div class="bar-track"><div class="bar-fill bar-immo" style="width:7%"></div></div>
+                                    <span class="pct">7%</span>
+                                </div>
+                                <div class="alloc-item">
+                                    <span>Liquidités</span>
+                                    <div class="bar-track"><div class="bar-fill bar-liquidite" style="width:3%"></div></div>
+                                    <span class="pct">3%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Stats -->
+                        <div class="stats-grid">
+                            <div class="stat-box">
+                                <span class="stat-val">100 €</span>
+                                <span class="stat-lbl">Versement min./mois</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-val">25 ans</span>
+                                <span class="stat-lbl">Horizon recommandé</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-val">~180 K€</span>
+                                <span class="stat-lbl">Capital projeté (25 ans)</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-val">100 %</span>
+                                <span class="stat-lbl">Capital disponible</span>
+                            </div>
+                        </div>
+
+                        <div class="fiscal-box">
+                            <span class="fiscal-icon">🔒</span>
+                            <p class="fiscal-text">Capital <strong>bloqué jusqu'à la retraite</strong> · Aucun retrait possible avant l'âge légal · Sécurité garantie de votre épargne</p>
+                        </div>
+
+                        <!-- Points forts -->
+                        <ul class="points-list">
+                            <li>ETF Monde (MSCI World) à frais ultra-réduits</li>
+                            <li>Rééquilibrage automatique trimestriel</li>
+                            <li>Sortie en capital ou en rente au choix à la retraite</li>
+                            <li>Transmission facilitée aux bénéficiaires</li>
+                        </ul>
+                    </div>
+                    <a href="simulateur.html" class="btn-offer" data-i18n="profile_young_cta">🚀 Lancer mon avenir</a>
+                </div>
+
+                <!-- ── CARTE 2 : SALARIÉS (featured) ── -->
+                <div class="offer-card featured">
+                    <div class="card-header">
+                        <span class="offer-tag" data-i18n="profile_employee_tag">⭐ Le plus choisi</span>
+                        <span class="offer-icon">💼</span>
+                        <h3 data-i18n="profile_employee">Profil Salariés</h3>
+                        <p class="target" data-i18n="profile_employee_target">35 – 55 ans · Équilibre optimal</p>
+                        <div class="rate-badge">
+                            <span>Rendement estimé</span>
+                            <span class="rate-value">25 % / an</span>
+                        </div>
+                    </div>
+
+                    <div class="card-body">
+                        <p class="card-desc" data-i18n="profile_employee_text">Le parfait équilibre entre performance et sécurité pour compléter votre retraite d'État et maintenir votre niveau de vie.</p>
+
+                        <!-- Répartition -->
+                        <div class="alloc-section">
+                            <p class="alloc-title">📊 Répartition du portefeuille</p>
+                            <div class="alloc-bar-row">
+                                <div class="alloc-item">
+                                    <span>Actions</span>
+                                    <div class="bar-track"><div class="bar-fill bar-actions" style="width:50%"></div></div>
+                                    <span class="pct">50%</span>
+                                </div>
+                                <div class="alloc-item">
+                                    <span>Immobilier</span>
+                                    <div class="bar-track"><div class="bar-fill bar-immo" style="width:25%"></div></div>
+                                    <span class="pct">25%</span>
+                                </div>
+                                <div class="alloc-item">
+                                    <span>Obligations</span>
+                                    <div class="bar-track"><div class="bar-fill bar-oblig" style="width:20%"></div></div>
+                                    <span class="pct">20%</span>
+                                </div>
+                                <div class="alloc-item">
+                                    <span>Liquidités</span>
+                                    <div class="bar-track"><div class="bar-fill bar-liquidite" style="width:5%"></div></div>
+                                    <span class="pct">5%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Stats -->
+                        <div class="stats-grid">
+                            <div class="stat-box">
+                                <span class="stat-val">150 €</span>
+                                <span class="stat-lbl">Versement min./mois</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-val">15 ans</span>
+                                <span class="stat-lbl">Horizon recommandé</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-val">~95 K€</span>
+                                <span class="stat-lbl">Capital projeté (15 ans)</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-val">+ 500 €</span>
+                                <span class="stat-lbl">Rente mensuelle est.</span>
+                            </div>
+                        </div>
+
+                        <!-- Avantages pratiques -->
+                        <div class="fiscal-box">
+                            <span class="fiscal-icon">🔒</span>
+                            <p class="fiscal-text">Capital <strong>bloqué jusqu'à la retraite</strong> · Disponible uniquement à l'âge légal · Rente viagère ou capital versé à terme</p>
+                        </div>
+
+                        <!-- Points forts -->
+                        <ul class="points-list">
+                            <li>Sécurisation progressive à 5 ans de la retraite</li>
+                            <li>Option rente viagère avec réversion au conjoint</li>
+                            <li>Transfert PEE / PERCO existant possible</li>
+                            <li>Épargne protégée et non saisissable</li>
+                        </ul>
+                    </div>
+                    <a href="simulateur.html" class="btn-offer featured-btn" data-i18n="profile_employee_cta">💰 Calculer mon complément</a>
+                </div>
+
+                <!-- ── CARTE 3 : INDÉPENDANTS ── -->
+                <div class="offer-card">
+                    <div class="card-header">
+                        <span class="offer-icon">🛠️</span>
+                        <h3 data-i18n="profile_freelance">Profil Indépendants</h3>
+                        <p class="target" data-i18n="profile_freelance_target">TNS · Entrepreneurs · Libéraux</p>
+                        <div class="rate-badge">
+                            <span>Rendement estimé</span>
+                            <span class="rate-value">27 % / an</span>
+                        </div>
+                    </div>
+
+                    <div class="card-body">
+                        <p class="card-desc" data-i18n="profile_freelance_text">Conçu pour ceux qui n'ont pas de retraite complémentaire d'entreprise. Versements flexibles, avantages fiscaux maximaux.</p>
+
+                        <!-- Répartition -->
+                        <div class="alloc-section">
+                            <p class="alloc-title">📊 Répartition du portefeuille</p>
+                            <div class="alloc-bar-row">
+                                <div class="alloc-item">
+                                    <span>Actions</span>
+                                    <div class="bar-track"><div class="bar-fill bar-actions" style="width:65%"></div></div>
+                                    <span class="pct">65%</span>
+                                </div>
+                                <div class="alloc-item">
+                                    <span>Immobilier</span>
+                                    <div class="bar-track"><div class="bar-fill bar-immo" style="width:20%"></div></div>
+                                    <span class="pct">20%</span>
+                                </div>
+                                <div class="alloc-item">
+                                    <span>Obligations</span>
+                                    <div class="bar-track"><div class="bar-fill bar-oblig" style="width:10%"></div></div>
+                                    <span class="pct">10%</span>
+                                </div>
+                                <div class="alloc-item">
+                                    <span>Garanti</span>
+                                    <div class="bar-track"><div class="bar-fill bar-garanti" style="width:5%"></div></div>
+                                    <span class="pct">5%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Stats -->
+                        <div class="stats-grid">
+                            <div class="stat-box">
+                                <span class="stat-val">200 €</span>
+                                <span class="stat-lbl">Versement min./mois</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-val">20 ans</span>
+                                <span class="stat-lbl">Horizon recommandé</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-val">~76 K€</span>
+                                <span class="stat-lbl">Capital projeté (20 ans)*</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-val">Flexible</span>
+                                <span class="stat-lbl">Fréquence de versement</span>
+                            </div>
+                        </div>
+
+                        <!-- Avantages pratiques -->
+                        <div class="fiscal-box">
+                            <span class="fiscal-icon">🔒</span>
+                            <p class="fiscal-text">Capital <strong>bloqué jusqu'à la retraite</strong> · Aucun retrait anticipé · Versements modulables selon vos revenus</p>
+                        </div>
+
+                        <!-- Points forts -->
+                        <ul class="points-list">
+                            <li>Versements modulables selon revenus variables</li>
+                            <li>Suspension possible sans pénalité</li>
+                            <li>Compatible cumul PER individuel + PER collectif</li>
+                            <li>Épargne protégée et non saisissable</li>
+                        </ul>
+                    </div>
+                    <a href="simulateur.html" class="btn-offer" data-i18n="profile_freelance_cta">🛡️ Protéger mon activité</a>
+                </div>
+
+            </div><!-- /offers-grid -->
+
+            <p style="text-align:center; font-size:0.78rem; color:#94a3b8; margin-top:20px;">* Projection indicative basée sur 200 €/mois · Les performances passées ne préjugent pas des performances futures.</p>
+        </div>
+    </section>
+
+    <section class="fees-highlight">
+        <div class="container">
+            <div class="glass-card reveal">
+                <h2>
+                    <span data-i18n="fees_title">Zéro frais cachés.</span>
+                    <span data-i18n="fees_title_span"> Zéro compromis.</span>
+                </h2>
+                <div class="fees-display">
+                    <div class="fee-block">
+                        <span class="amount" data-target="0">0%</span>
+                        <span class="label" data-i18n="fees_entry">Frais d'entrée</span>
+                    </div>
+                    <div class="fee-divider"></div>
+                    <div class="fee-block">
+                        <span class="amount" data-target="0.6">0.6%</span>
+                        <span class="label" data-i18n="fees_management">Gestion annuelle</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section class="features-section reveal">
+    <div class="container">
+        <div class="features-grid">
+            <div class="feature-item">
+                <div class="feature-icon">📈</div>
+                <h3 data-i18n="feat1_title">Performance</h3>
+                <p data-i18n="feat1_text">Accès aux meilleurs supports : OPCVM, ETF et Private Equity.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">💸</div>
+                <h3 data-i18n="feat2_title">Frais réduits</h3>
+                <p data-i18n="feat2_text">0% de frais d'entrée et de versement pour maximiser votre capital.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">🤝</div>
+                <h3 data-i18n="feat3_title">Experts</h3>
+                <p data-i18n="feat3_text">Un accompagnement par des conseillers certifiés à chaque étape.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">💻</div>
+                <h3 data-i18n="feat4_title">100% en ligne</h3>
+                <p data-i18n="feat4_text">Gérez votre contrat depuis votre espace sécurisé, 24h/24.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="faq-section reveal">
+    <div class="container">
+        <span class="subtitle" data-i18n="faq_sub">Des réponses à vos questions</span>
+        <h2 data-i18n="faq_title">Tout savoir sur RetraiteDigitale</h2>
+        <div class="faq-grid">
+            <div class="faq-item"><div class="faq-question"><h4 data-i18n="faq1_q">Qu'est-ce qu'un PER ?</h4><span class="faq-icon">+</span></div><div class="faq-answer"><p data-i18n="faq1_a">Le PER est un produit d'épargne à long terme qui vous permet d'accumuler une épargne pour votre retraite tout en bénéficiant d'avantages fiscaux immédiats.</p></div></div>
+            <div class="faq-item"><div class="faq-question"><h4 data-i18n="faq2_q">Mon argent est-il bloqué jusqu'à ma retraite ?</h4><span class="faq-icon">+</span></div><div class="faq-answer"><p data-i18n="faq2_a">En principe oui, mais la loi prévoit des cas de déblocage anticipé : l'achat de votre résidence principale, ou les accidents de la vie.</p></div></div>
+            <div class="faq-item"><div class="faq-question"><h4 data-i18n="faq3_q">Quels sont les frais appliqués ?</h4><span class="faq-icon">+</span></div><div class="faq-answer"><p data-i18n="faq3_a">Chez AER-Services, nous avons supprimé les frais d'entrée et les frais sur versements (0%). Seuls des frais de gestion annuels réduits s'appliquent.</p></div></div>
+            <div class="faq-item"><div class="faq-question"><h4 data-i18n="faq4_q">Puis-je transférer un ancien contrat (Madelin, Perp, PERCO) ?</h4><span class="faq-icon">+</span></div><div class="faq-answer"><p data-i18n="faq4_a">Oui, absolument. Nous nous occupons de toutes les démarches administratives sans frais de dossier.</p></div></div>
+            <div class="faq-item"><div class="faq-question"><h4 data-i18n="faq5_q">Comment fonctionne la réduction d'impôt ?</h4><span class="faq-icon">+</span></div><div class="faq-answer"><p data-i18n="faq5_a">Les sommes versées sont déductibles de votre revenu imposable. Par exemple, 1 000€ versés à une tranche à 30% = 300€ économisés.</p></div></div>
+            <div class="faq-item"><div class="faq-question"><h4 data-i18n="faq6_q">Quel est le versement minimum ?</h4><span class="faq-icon">+</span></div><div class="faq-answer"><p data-i18n="faq6_a">Vous pouvez commencer dès 50€ par mois ou faire des versements libres selon vos capacités.</p></div></div>
+            <div class="faq-item"><div class="faq-question"><h4 data-i18n="faq7_q">Qui gère mon argent ?</h4><span class="faq-icon">+</span></div><div class="faq-answer"><p data-i18n="faq7_a">Votre capital est géré par nos algorithmes de pilotage automatique sous supervision d'experts, chez nos assureurs partenaires.</p></div></div>
+            <div class="faq-item"><div class="faq-question"><h4 data-i18n="faq8_q">Est-ce risqué ?</h4><span class="faq-icon">+</span></div><div class="faq-answer"><p data-i18n="faq8_a">Comme tout investissement, un risque de perte en capital existe. Nous sécurisons progressivement votre épargne à l'approche de la retraite.</p></div></div>
+            <div class="faq-item"><div class="faq-question"><h4 data-i18n="faq9_q">Puis-je suspendre mes versements ?</h4><span class="faq-icon">+</span></div><div class="faq-answer"><p data-i18n="faq9_a">Oui, votre contrat est totalement flexible. Mettez en pause, augmentez ou diminuez vos versements en un clic.</p></div></div>
+            <div class="faq-item"><div class="faq-question"><h4 data-i18n="faq10_q">Comment se passe la sortie à la retraite ?</h4><span class="faq-icon">+</span></div><div class="faq-answer"><p data-i18n="faq10_a">Vous choisissez : capital en une fois, rente à vie mensuelle, ou un mélange des deux.</p></div></div>
+        </div>
+    </div>
+</section>
+
+<section class="feedback-area reveal">
+    <div class="container feedback-grid">
+        <div class="form-container">
+            <h2 data-i18n="form_title">Votre expérience nous intéresse</h2>
+            <p class="form-subtitle" data-i18n="form_subtitle">Partagez votre avis avec la communauté AER</p>
+            <form class="styled-form">
+                <div class="rating-section">
+                    <label data-i18n="form_rating">Note globale</label>
+                    <div class="stars-options">
+                        <input type="radio" name="rating" value="5" id="r5"><label for="r5">★</label>
+                        <input type="radio" name="rating" value="4" id="r4"><label for="r4">★</label>
+                        <input type="radio" name="rating" value="3" id="r3"><label for="r3">★</label>
+                        <input type="radio" name="rating" value="2" id="r2"><label for="r2">★</label>
+                        <input type="radio" name="rating" value="1" id="r1"><label for="r1">★</label>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label for="name" data-i18n="form_name">Nom complet</label>
+                    <input type="text" id="name" data-i18n-placeholder="form_name_ph" placeholder="Ex: Jean Dupont" class="full-input" required>
+                </div>
+                <div class="input-group">
+                    <label for="message" data-i18n="form_msg">Votre message</label>
+                    <textarea id="message" data-i18n-placeholder="form_msg_ph" placeholder="Qu'avez-vous pensé de nos services ?" rows="4" class="full-input" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">
+                    <span data-i18n="form_submit">Publier mon avis</span>
+                    <i class="arrow-icon">→</i>
+                </button>
+            </form>
+        </div>
+        <div class="reviews-display">
+            <h3 data-i18n="reviews_title">Derniers retours clients</h3>
+            <div class="vertical-scroll-window">
+                <div class="vertical-rail">
+                    <div class="review-card"><div class="stars">⭐⭐⭐⭐⭐</div><p>Très bon et fiable. J'ai déposé 5 000€ après avoir utilisé le simulateur.</p><span class="user">- Marc L.</span></div>
+                    <div class="review-card"><div class="stars">⭐⭐⭐⭐☆</div><p>Zéro paperasse, c'est ce qu'il me fallait pour ma retraite. Très sérieux.</p><span class="user">- Jean-Pierre M.</span></div>
+                    <div class="review-card"><div class="stars">⭐⭐⭐☆☆</div><p>Un peu d'hésitation au début, mais l'espace client est top et fluide.</p><span class="user">- Thomas V.</span></div>
+                    <div class="review-card"><div class="stars">⭐⭐⭐⭐⭐</div><p>Je ne suis pas quelqu'un qui écrit souvent des avis, mais après 3 ans, je peux dire que c'est sérieux.</p><span class="user">- Fatou K.</span></div>
+                    <div class="review-card"><div class="stars">⭐⭐⭐⭐⭐</div><p>Je suis inscrit sur AER depuis 4 ans. Tout s'est toujours bien passé.</p><span class="user">Claire N.</span></div>
+                    <div class="review-card"><div class="stars">⭐⭐⭐⭐☆</div><p>Après 4 ans, je peux dire que c'est fiable. Les performances varient selon les périodes.</p><span class="user">— Sabrina M.</span></div>
+                    <div class="review-card"><div class="stars">⭐⭐⭐☆</div><p>Globalement satisfait. J'aurais aimé voir plus de détails sur les frais dès la première page.</p><span class="user">Olivier T.</span></div>
+                    <div class="review-card"><div class="stars">⭐⭐⭐⭐⭐</div><p>J'ai comparé avec ma banque traditionnelle et les projections sont plus détaillées ici.</p><span class="user">— Lucien B.</span></div>
+                    <div class="review-card"><div class="stars">⭐⭐⭐⭐⭐</div><p>Les étapes sont claires. J'ai compris le fonctionnement en moins de 10 minutes.</p><span class="user">Alain R.</span></div>
+                    <div class="review-card"><div class="stars">⭐⭐⭐⭐☆</div><p>Le simulateur est bluffant. J'ai comparé avec ma banque traditionnelle… rien à voir.</p><span class="user">— Chantal E.</span></div>
+                    <div class="review-card"><div class="stars">⭐⭐⭐☆☆</div><p>Je ne suis pas encore convaincu à 100%, mais l'expérience utilisateur est clairement au-dessus de la moyenne.</p><span class="user">— Boris T.</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="img/log.png" alt="RetraiteDigitale Logo" class="footer-logo-img">
+                </div>
+                <p data-i18n="footer_brand">La nouvelle ère de l'épargne retraite : simple, performante et transparente.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4 data-i18n="footer_nav">Navigation</h4>
+                    <a href="index.html" data-i18n="nav_home">Accueil</a>
+                    <a href="fonctionnement.html" data-i18n="nav_how">Fonctionnement</a>
+                    <a href="simulateur.html" data-i18n="nav_sim">Simulateur</a>
+                </div>
+                <div class="link-group">
+                    <h4 data-i18n="footer_legal">Légal</h4>
+                    <a href="#" data-i18n="footer_mentions">Mentions légales</a>
+                    <a href="#" data-i18n="footer_privacy">Confidentialité</a>
+                    <a href="#" data-i18n="footer_cgu">CGU</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer_copy">©2023 AER-SERVICES . Les performances passées ne préjugent pas des performances futures.</p>
+            <div class="partners">
+                <span data-i18n="footer_partners">Partenaires de confiance :</span>
+                <span class="partner-name">Crédit Agricole</span>
+                <span class="partner-name">Generali</span>
+                <span class="partner-name">Suravenir</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="accueil.js"></script>
+<script src="i18naccueil.js"></script>
+</body>
+</html>

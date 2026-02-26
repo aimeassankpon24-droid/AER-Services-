@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulateur | RetraiteDigitale</title>
+    <link rel="stylesheet" href="offres.css">
+    <link rel="stylesheet" href="simulateur.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="img/log.png" class="logo-img" alt="Logo AER">
+            </div>
+            <div class="nav-right-stack">
+                <div class="top-info-row">
+                    <span>📧 contact@retraitedigitale.fr</span>
+                    <span>📞 01 23 45 67 89</span>
+                    <span>🕒 Lun - Ven : 9h00 - 18h00</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="accueil.html"   data-i18n="nav_home">Accueil</a></li>
+                    <li><a href="offres.html"     data-i18n="nav_how">Fonctionnement</a></li>
+                    <li><a href="simulateur.html" data-i18n="nav_simulator" class="nav-cta">Simulateur</a></li>
+                    <li><a href="contact.html"    data-i18n="nav_contact">Contact</a></li>
+                    <li><a href="login.php"       data-i18n="nav_login" class="login-link">Connexion</a></li>
+                    <li>
+                        <div class="lang-switcher">
+                            <button class="lang-btn" data-lang="fr" onclick="setLang('fr')">🇫🇷 FR</button>
+                            <button class="lang-btn" data-lang="en" onclick="setLang('en')">🇬🇧 EN</button>
+                            <button class="lang-btn" data-lang="de" onclick="setLang('de')">🇩🇪 DE</button>
+                            <button class="lang-btn" data-lang="it" onclick="setLang('it')">🇮🇹 IT</button>
+                            <button class="lang-btn" data-lang="es" onclick="setLang('es')">🇪🇸 ES</button>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="sim-wrapper">
+        <div class="container">
+            <div class="sim-grid">
+
+                <!-- ── PANNEAU GAUCHE : CONTRÔLES ── -->
+                <aside class="sim-controls">
+                    <span class="badge" data-i18n="sim_badge">Configuration</span>
+                    <h2>
+                        <span data-i18n="sim_title">Simulez votre</span>
+                        <span data-i18n="sim_title_span"> avenir</span>
+                    </h2>
+
+                    <div class="input-card">
+
+                        <div class="control-group">
+                            <label data-i18n="sim_initial">Versement initial</label>
+                            <input type="range" id="initialDeposit" min="500" max="50000" step="500" value="5000">
+                            <div class="val-display"><span id="val-initial">5 000</span> €</div>
+                        </div>
+
+                        <div class="control-group">
+                            <label data-i18n="sim_monthly">Versement mensuel</label>
+                            <input type="range" id="monthlyDeposit" min="100" max="2000" step="50" value="200">
+                            <div class="val-display"><span id="val-monthly">200</span> €</div>
+                        </div>
+
+                        <div class="control-group">
+                            <label data-i18n="sim_duration">Durée du placement</label>
+                            <input type="range" id="years" min="1" max="40" step="1" value="20">
+                            <div class="val-display"><span id="val-years">20</span> <span data-i18n="sim_years">ans</span></div>
+                        </div>
+
+                        <div class="control-group">
+                            <label data-i18n="sim_profile">Profil de gestion</label>
+                            <div class="profile-tabs">
+                                <button class="tab-btn" data-rate="0.20">
+                                    🌱 <span data-i18n="profile_young_short">Jeune</span>
+                                    <span class="tab-rate">20 % / an</span>
+                                </button>
+                                <button class="tab-btn active" data-rate="0.25">
+                                    💼 <span data-i18n="profile_employee_short">Salarié</span>
+                                    <span class="tab-rate">25 % / an</span>
+                                </button>
+                                <button class="tab-btn" data-rate="0.27">
+                                    🛠️ <span data-i18n="profile_freelance_short">Indép.</span>
+                                    <span class="tab-rate">27 % / an</span>
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </aside>
+
+                <!-- ── PANNEAU DROIT : RÉSULTATS ── -->
+                <main class="sim-display">
+                    <div class="result-card">
+
+                        <div class="result-header">
+                            <p data-i18n="sim_result_label">Capital projeté à terme</p>
+                            <h2 id="totalCapital">0 €</h2>
+                        </div>
+
+                        <div class="mini-stats">
+                            <div class="m-stat">
+                                <span data-i18n="sim_invested">Total versé</span>
+                                <strong id="totalInvested">0 €</strong>
+                            </div>
+                            <div class="m-stat">
+                                <span data-i18n="sim_gains">Gains générés</span>
+                                <strong id="totalGains" class="text-success">+0 €</strong>
+                            </div>
+                        </div>
+
+                        <div class="multiplier-box">
+                            <span class="mult-label" data-i18n="sim_multiplier_label">Votre argent a été multiplié par</span>
+                            <span class="mult-val" id="multiplier">x—</span>
+                        </div>
+
+                        <div class="chart-box">
+                            <canvas id="retirementChart"></canvas>
+                        </div>
+
+                        <button class="btn-primary-full" onclick="window.location.href='login.php'" data-i18n="sim_cta">
+                            Ouvrir mon contrat maintenant
+                        </button>
+
+                    </div>
+                </main>
+
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <img src="img/log.png" alt="RetraiteDigitale Logo" class="footer-logo-img">
+                    </div>
+                    <p data-i18n="footer_tagline">La nouvelle ère de l'épargne retraite : simple, performante et transparente.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4 data-i18n="footer_nav">Navigation</h4>
+                        <a href="accueil.html"    data-i18n="nav_home">Accueil</a>
+                        <a href="offres.html"     data-i18n="nav_how">Fonctionnement</a>
+                        <a href="simulateur.html" data-i18n="nav_simulator">Simulateur</a>
+                    </div>
+                    <div class="link-group">
+                        <h4 data-i18n="footer_legal">Légal</h4>
+                        <a href="#" data-i18n="footer_mentions">Mentions légales</a>
+                        <a href="#" data-i18n="footer_privacy">Confidentialité</a>
+                        <a href="#" data-i18n="footer_cgu">CGU</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_copy">© 2026 AER-SERVICES. Les performances passées ne préjugent pas des performances futures.</p>
+                <div class="partners">
+                    <span data-i18n="footer_partners">Partenaires de confiance :</span>
+                    <span class="partner-name">Crédit Agricole</span>
+                    <span class="partner-name">Generali</span>
+                    <span class="partner-name">Suravenir</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="offres.js"></script>
+    <script src="simulateur.js"></script>
+    <script src="i18nsimulateur.js"></script>
+
+</body>
+</html>
